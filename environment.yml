@@ -1,0 +1,19 @@
+# Conda environment for CI-Project (clustering + notebooks)
+# Create:  conda env create -f environment.yml
+# Activate: conda activate ci-project
+
+name: ci-project
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - "numpy>=1.26,<2"
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - scikit-learn
+  - tqdm
+  - jupyter
+  - ipykernel
