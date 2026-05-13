@@ -3,7 +3,7 @@ from tqdm import tqdm
 
 
 class PAM:
-    def __init__(self, n_clusters=4, max_iter=500, random_state=42):
+    def __init__(self, n_clusters=4, max_iter=700, random_state=42):
         self.n_clusters = n_clusters
         self.max_iter = max_iter
         self.random_state = random_state
